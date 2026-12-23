@@ -1,0 +1,12 @@
+# MATLAB autosave and backup files
+*.asv
+*.m~
+*.mlx~
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
