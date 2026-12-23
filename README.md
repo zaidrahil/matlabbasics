@@ -1,27 +1,18 @@
 # MATLAB Basics
 
-A guided introduction to MATLAB for numerical computing. The repository starts with a runnable notebook and explains the MATLAB syntax and functions used in each lesson.
+A guided MATLAB course. Follow the numbered notebooks in order. Each lesson introduces the theory, explains the relevant MATLAB syntax or function, then gives a small example and practice prompts.
 
 ## Learning path
 
-1. [MATLAB concepts and practice guide](docs/learning-guide.md)
-2. [Run the introductory notebook](basicmatlab.ipynb) in MATLAB Online, MATLAB, or a compatible notebook environment with a MATLAB kernel.
+1. [MATLAB foundations](notebooks/01-matlab-foundations.ipynb) — workspace, values, arrays, dimensions, the colon operator, and indexing.
+2. [Math, analysis, and plots](notebooks/02-matlab-math-and-plots.ipynb) — element-wise and matrix operations, logical indexing, reductions, figures, conditions, loops, and functions.
 
-## Topics
+For additional explanations and common errors, read the [MATLAB learning guide](docs/learning-guide.md). The previous notebook is preserved in [archive/original-notes](archive/original-notes/).
 
-- Command window, scripts, comments, and semicolons
-- Variables, arrays, indexing, and element-wise operations
-- Vectors, matrices, and matrix algebra
-- Colon expressions and built-in functions
-- Plotting, labels, and readable figures
-- Conditions, loops, and functions
-- Debugging common size and indexing errors
+## Start
 
-## Start here
+Open a notebook in MATLAB or MATLAB Online and run its cells in order. A semicolon suppresses output; remove it while learning if you want to inspect an intermediate value. MATLAB indexing starts at 1.
 
-In MATLAB, open the notebook or create a script and run each section. MATLAB statements usually omit a trailing semicolon when you want to see the result; add `; ` (without the space before semicolon) to suppress output. The notebook uses `% comment` for inline explanations.
+## Practice routine
 
-## Practice
-
-After each section, change the inputs, predict the result, and run it. The guide includes short exercises with expected reasoning.
-
+Read the section, predict the result, and then run the code. Change one input and describe how the output changes. Check array dimensions with `size` whenever a matrix operation behaves unexpectedly.
